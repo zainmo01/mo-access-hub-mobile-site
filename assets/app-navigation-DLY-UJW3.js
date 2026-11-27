@@ -1,0 +1,1 @@
+function e(e){return e===`nawaqsy`?`/apps/nawaqsy`:e===`trenza`?`/apps/trenza`:e===`invosync`?`/apps/invosync`:e===`expense`?`/apps/expense`:e===`delivery`?`/apps/delivery`:`/apps/$appKey`}function t(e){return e===`manager`?`admin`:`employee`}export{t as n,e as t};

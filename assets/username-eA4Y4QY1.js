@@ -1,0 +1,1 @@
+var e=e=>e.trim().toLowerCase(),t=t=>`${e(t)}@portal.local`,n=/^[a-z0-9._-]{3,30}$/;export{e as n,t as r,n as t};

@@ -1,0 +1,1 @@
+function e(e){return String(e??``).replace(/[&<>"']/g,e=>{switch(e){case`&`:return`&amp;`;case`<`:return`&lt;`;case`>`:return`&gt;`;case`"`:return`&quot;`;default:return`&#39;`}})}function t(e,t){let n=Number(e);return Number.isFinite(n)&&n>0&&n<=500?n:t}export{t as n,e as t};
