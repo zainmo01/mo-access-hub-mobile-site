@@ -1,0 +1,1 @@
+import{r as e}from"./useRouter-DFeFks9M.js";import{a as t,n}from"./useAuth-9mmHjUeG.js";var r=e();function i(){let{role:e,tenantId:i}=n();return(0,r.jsx)(t,{to:e===`super_admin`&&!i?`/super-admin`:e===`employee`?`/pos`:`/dashboard`,replace:!0})}export{i as component};

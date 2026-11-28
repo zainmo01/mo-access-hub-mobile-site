@@ -1,0 +1,1 @@
+import{r as e}from"./useRouter-DFeFks9M.js";import{t}from"./ProtectedRoute-C40a1-3j.js";import n from"./DataImport-JaPls73R.js";var r=e(),i=()=>(0,r.jsx)(t,{adminOnly:!0,superAdminOnly:!1,children:(0,r.jsx)(n,{})});export{i as component};
