@@ -1,0 +1,1 @@
+var e=e=>new Intl.NumberFormat(`en-US`,{style:`currency`,currency:`EGP`,maximumFractionDigits:2}).format(Number(e??0)),t=e=>e?new Date(e).toLocaleDateString(`en-GB`,{day:`2-digit`,month:`short`,year:`numeric`}):`—`,n=e=>e?new Date(e).toLocaleString(`en-GB`,{day:`2-digit`,month:`short`,year:`numeric`,hour:`2-digit`,minute:`2-digit`}):`—`;export{n,e as r,t};
