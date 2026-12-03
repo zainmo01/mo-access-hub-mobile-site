@@ -1,0 +1,1 @@
+import{r as e}from"./useRouter-DFeFks9M.js";import{t}from"./WorkspaceSession-1S_qNlC8.js";import{Nt as n,ot as r}from"./index-CZT7OOfa.js";var i=e();function a(){let{workspaceUserId:e}=r.useRouteContext();return(0,i.jsx)(t,{userId:e,children:(0,i.jsx)(n,{})},e)}export{a as component};

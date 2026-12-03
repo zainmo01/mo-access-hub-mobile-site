@@ -1,1 +1,0 @@
-import{r as e}from"./useRouter-DFeFks9M.js";import{t}from"./badge-CL2WJ-fQ.js";import{n}from"./i18n-Bb_eMizN.js";var r=e();function i({status:e}){let{t:i}=n(),a=e===`Finalized`||e===`Received & Deducted`||e===`Active`||e===`Paid`?`brand`:e.startsWith(`Pending`)?`warning`:`secondary`;return(0,r.jsx)(t,{variant:a,children:i(e)})}export{i as t};
