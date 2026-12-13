@@ -1,0 +1,1 @@
+var e=`Pending Supplier Pickup`,t=`Received & Deducted`,n=`Rejected`;function r(e){return e.filter(e=>e.status!==n)}function i(e){let t=0;return[...e].sort((e,t)=>e.date.localeCompare(t.date)).map(e=>(e.pending||(t=Math.round((t+e.debit-e.credit)*100)/100),{...e,balance:t}))}export{i as a,r as i,t as n,n as r,e as t};

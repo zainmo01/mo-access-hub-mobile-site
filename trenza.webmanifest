@@ -1,0 +1,22 @@
+{
+  "id": "/apps/trenza/pos",
+  "name": "ترينزا - نقطة البيع",
+  "short_name": "ترينزا",
+  "description": "نقطة البيع والمخزون للصيدلية",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/apps/trenza/pos?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#010101",
+  "theme_color": "#010101",
+  "icons": [
+    { "src": "/trenza-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/trenza-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/trenza-icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "نقطة البيع", "url": "/apps/trenza/pos?source=app", "icons": [{ "src": "/trenza-icon-192.png", "sizes": "192x192" }] },
+    { "name": "المرتجعات", "url": "/apps/trenza/returns", "icons": [{ "src": "/trenza-icon-192.png", "sizes": "192x192" }] }
+  ]
+}
