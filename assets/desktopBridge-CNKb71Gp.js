@@ -1,1 +1,0 @@
-var e=typeof window<`u`&&window.trenzaDesktop?window.trenzaDesktop:null,t=()=>!!e;export{t as n,e as t};

@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-B0Z9INg1.js";var t=e({desktop:()=>n,isDesktop:()=>r}),n=typeof window<`u`&&window.trenzaDesktop?window.trenzaDesktop:null,r=()=>!!n;export{t as n,r,n as t};
