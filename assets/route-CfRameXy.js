@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-Ciaf_P-h.js";import{n as t}from"./Match-Btny0n8y.js";import{t as n}from"./WorkspaceSession-CGZ4EQhp.js";import{ot as r}from"./index-DtGzS-2F.js";var i=e();function a(){let{workspaceUserId:e}=r.useRouteContext();return(0,i.jsx)(n,{userId:e,children:(0,i.jsx)(t,{})},e)}export{a as component};
