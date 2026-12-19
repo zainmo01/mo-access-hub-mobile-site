@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-Ciaf_P-h.js";import{n as t}from"./BulkBarcodePrintDialog-Bsmqbq2E.js";var n=e();function r({open:e,onOpenChange:r,product:i}){return i?(0,n.jsx)(t,{open:e,onOpenChange:r,products:[i],allowAdd:!0}):null}export{r as t};
