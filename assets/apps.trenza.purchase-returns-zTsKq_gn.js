@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-Ciaf_P-h.js";import{t}from"./ProtectedRoute-CF-a_FNT.js";import{t as n}from"./Returns-B0o5ItJC.js";var r=e();function i(){return(0,r.jsx)(n,{kind:`purchase`})}var a=()=>(0,r.jsx)(t,{adminOnly:!1,superAdminOnly:!1,children:(0,r.jsx)(i,{})});export{a as component};

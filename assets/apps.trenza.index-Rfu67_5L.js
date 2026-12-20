@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-Ciaf_P-h.js";import{a as t,c as n,r,t as i}from"./useEmployeeAccess-DgT5njYl.js";var a=e();function o(){let{role:e,tenantId:o}=t(),{allowedPages:s,loaded:c}=i();if(e===`employee`&&!c)return null;let l=e===`super_admin`&&!o?`/super-admin`:e===`employee`?r(s):`/dashboard`;return(0,a.jsx)(n,{to:l,replace:!0})}export{o as component};
