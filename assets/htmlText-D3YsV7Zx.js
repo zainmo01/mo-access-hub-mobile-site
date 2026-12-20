@@ -1,1 +1,0 @@
-function e(e){return String(e??``).replace(/[&<>"']/g,e=>{switch(e){case`&`:return`&amp;`;case`<`:return`&lt;`;case`>`:return`&gt;`;case`"`:return`&quot;`;default:return`&#39;`}})}function t(e,t){let n=Number(e);return Number.isFinite(n)&&n>0&&n<=500?n:t}function n(e){return e>=76?e-8:e>=56?e-10:Math.max(30,e-4)}export{t as n,n as r,e as t};
