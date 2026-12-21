@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-Ciaf_P-h.js";import{t}from"./ProtectedRoute-Cl0xDc3X.js";import{t as n}from"./Returns-B69gkPbW.js";var r=e(),i=()=>(0,r.jsx)(t,{adminOnly:!1,superAdminOnly:!1,children:(0,r.jsx)(n,{})});export{i as component};

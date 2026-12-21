@@ -1,0 +1,1 @@
+function e(e,t,n){return t?!e||e.id!==t?`blocking`:n-e.at>=6e4?`background`:`fresh`:`none`}var t={current:null};export{t as n,e as t};
