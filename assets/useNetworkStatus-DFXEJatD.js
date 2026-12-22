@@ -1,1 +1,0 @@
-import{a as e}from"./rolldown-runtime-B0Z9INg1.js";import{n as t}from"./jsx-runtime-Ciaf_P-h.js";var n=e(t(),1),r=(0,n.createContext)({isOnline:!0,justReconnected:!1,clearReconnectedFlag:()=>{}});function i(){return(0,n.useContext)(r)}export{i as t};
