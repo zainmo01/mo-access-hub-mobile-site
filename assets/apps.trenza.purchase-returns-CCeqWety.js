@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-B74pBk57.js";import{t}from"./ProtectedRoute-Brt_btCj.js";import{t as n}from"./Returns-BT6Y9bSg.js";var r=e();function i(){return(0,r.jsx)(n,{kind:`purchase`})}var a=()=>(0,r.jsx)(t,{adminOnly:!1,superAdminOnly:!1,children:(0,r.jsx)(i,{})});export{a as component};
