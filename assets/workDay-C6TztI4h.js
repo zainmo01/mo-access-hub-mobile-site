@@ -1,0 +1,1 @@
+function e(e=new Date){let t=new Date(e);return t.getHours()<6&&t.setDate(t.getDate()-1),t.setHours(0,0,0,0),t}export{e as t};
