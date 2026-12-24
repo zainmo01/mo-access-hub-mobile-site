@@ -1,0 +1,1 @@
+import{t as e}from"./clearNumber-C1I3OQN2.js";var t=t=>e(t,`en-US`,{style:`currency`,currency:`EGP`}),n=e=>e?new Date(e).toLocaleDateString(`en-GB`,{day:`2-digit`,month:`short`,year:`numeric`}):`—`,r=e=>e?new Date(e).toLocaleString(`en-GB`,{day:`2-digit`,month:`short`,year:`numeric`,hour:`2-digit`,minute:`2-digit`}):`—`;export{r as n,t as r,n as t};

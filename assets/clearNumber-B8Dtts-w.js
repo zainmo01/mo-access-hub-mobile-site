@@ -1,1 +1,0 @@
-var e=(e,t,n={})=>{let r=Number(e);return new Intl.NumberFormat(t,n).format(Number.isFinite(r)?r:0).replace(/٫/g,`.`)},t=(t,n,r={})=>{let i=Number(t),a=Number.isFinite(i)?Math.round(i*100):0,o=a%100==0?0:2;return e(a/100||0,n,{...r,minimumFractionDigits:o,maximumFractionDigits:o})};export{e as n,t};
