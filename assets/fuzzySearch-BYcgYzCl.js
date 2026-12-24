@@ -1,1 +1,0 @@
-import{a as e}from"./productSearch-ClNyujJ4.js";function t(t,n,r={}){return e(t,n,{price:!0,...r})}export{t};

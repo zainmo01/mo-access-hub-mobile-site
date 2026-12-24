@@ -1,0 +1,1 @@
+var e=e=>e===`cash_drawer`||e===`customer_account`||e===`stock`?e:`treasury`,t=t=>[`treasury`,`cash_drawer`].includes(e(t)),n={treasury:`الخزينة`,cash_drawer:`درج البيع`,customer_account:`حساب العميل`,stock:`المخزون`},r=t=>n[e(t)];export{r as n,t as r,e as t};

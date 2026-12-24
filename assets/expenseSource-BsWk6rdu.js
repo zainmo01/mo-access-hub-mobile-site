@@ -1,1 +1,0 @@
-var e=e=>e===`cash_drawer`||e===`customer_account`?e:`treasury`,t={treasury:`الخزينة`,cash_drawer:`درج البيع`,customer_account:`حساب العميل`},n=n=>t[e(n)];export{n,e as t};
