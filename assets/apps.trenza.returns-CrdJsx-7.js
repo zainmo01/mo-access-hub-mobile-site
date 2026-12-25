@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-B74pBk57.js";import{t}from"./ProtectedRoute-BN1mso19.js";import{t as n}from"./Returns-v_2DKkyN.js";var r=e(),i=()=>(0,r.jsx)(t,{adminOnly:!1,superAdminOnly:!1,children:(0,r.jsx)(n,{})});export{i as component};
