@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-B74pBk57.js";import{n as t}from"./BulkBarcodePrintDialog-CEE4mpq8.js";var n=e();function r({open:e,onOpenChange:r,product:i}){return i?(0,n.jsx)(t,{open:e,onOpenChange:r,products:[i]}):null}export{r as t};
