@@ -1,1 +1,0 @@
-import{a as e}from"./productSearch-BOdBPSLv.js";function t(t,n,r={}){return e(t,n,{price:!0,...r})}export{t};
