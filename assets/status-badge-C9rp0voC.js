@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-B74pBk57.js";import{t}from"./badge-zY-N8ik5.js";import{n}from"./i18n-ByOczsyq.js";var r=e();function i({status:e}){let{t:i}=n(),a=e===`Finalized`||e===`Received & Deducted`||e===`Active`||e===`Paid`?`brand`:e.startsWith(`Pending`)?`warning`:e===`Rejected`?`danger`:`secondary`;return(0,r.jsx)(t,{variant:a,children:i(e)})}export{i as t};
