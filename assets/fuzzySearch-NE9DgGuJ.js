@@ -1,0 +1,1 @@
+import{a as e}from"./productSearch-B4U9X9ae.js";function t(t,n,r={}){return e(t,n,{price:!0,...r})}export{t};
