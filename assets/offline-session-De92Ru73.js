@@ -1,0 +1,1 @@
+import{t as e}from"./session-client-B34N-Sla.js";import{n as t,s as n}from"./offline-read-cache-BEOhiaGR.js";async function r(){let{data:r,error:i}=await e.auth.getSession();return r.session?r.session:!i||!t(i)?null:n(e.auth.storageKey)}export{r as t};
