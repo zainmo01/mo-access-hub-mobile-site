@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-B74pBk57.js";import{d as t,l as n,r,s as i}from"./router-BPJebNIj.js";var a=e();function o(){let{role:e,tenantId:o}=t(),{allowedPages:s,loaded:c}=i();if(e===`employee`&&!c)return null;let l=e===`super_admin`&&!o?`/super-admin`:e===`employee`?n(s):`/dashboard`;return(0,a.jsx)(r,{to:l,replace:!0})}export{o as component};
