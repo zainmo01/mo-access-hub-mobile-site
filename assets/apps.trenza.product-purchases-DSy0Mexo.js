@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-B74pBk57.js";import{t}from"./ProtectedRoute-BelS87ww.js";import{t as n}from"./ProductHistory-CDJX0N5g.js";var r=e(),i=()=>(0,r.jsx)(t,{adminOnly:!1,superAdminOnly:!1,children:(0,r.jsx)(n,{kind:`purchases`},`purchases`)});export{i as component};
