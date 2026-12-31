@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-B74pBk57.js";import{t}from"./TrenzaLanding-D06tfN43.js";var n=e(),r=()=>(0,n.jsx)(t,{lang:`en`});export{r as component};
